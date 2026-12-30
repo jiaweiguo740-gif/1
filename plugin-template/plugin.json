@@ -1,0 +1,12 @@
+{
+  "name": "star-prism-theme",
+  "displayName": "碎镜星穹 · Star Prism",
+  "description": "Gemini 娘 · 碎镜星穹 2.0 跨主题视觉与互动桌宠联动套件（含暗夜/晶透/晨曦三套毛玻璃皮肤、双层动态壁纸与官方 Hooks 状态桥接）。",
+  "logo": "assets/logo.svg",
+  "version": "2.0.0",
+  "suggestedPrompts": [
+    "帮我切换碎镜星穹主题的壁纸风格",
+    "测试一下桌宠的思考与敲代码动作联动",
+    "教我怎么把原创视频打包成碎镜星穹动态壁纸"
+  ]
+}

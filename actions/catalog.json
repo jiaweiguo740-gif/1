@@ -1,0 +1,1913 @@
+{
+  "version": "2.0.0",
+  "slots": [
+    {
+      "id": 1,
+      "key": "idle",
+      "category": "daily",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "idle",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "星穹待机",
+        "en": "Starlight Idle"
+      }
+    },
+    {
+      "id": 2,
+      "key": "greet",
+      "category": "daily",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "greet",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "元气招呼",
+        "en": "Cheerful Greet"
+      }
+    },
+    {
+      "id": 3,
+      "key": "thinking",
+      "category": "work",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "thinking",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "深度思考",
+        "en": "Deep Thinking"
+      }
+    },
+    {
+      "id": 4,
+      "key": "coding",
+      "category": "work",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "coding",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "狂飙敲码",
+        "en": "Rapid Coding"
+      }
+    },
+    {
+      "id": 5,
+      "key": "terminal",
+      "category": "work",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "terminal",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "终端脉冲",
+        "en": "Terminal Pulse"
+      }
+    },
+    {
+      "id": 6,
+      "key": "reading",
+      "category": "work",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "reading",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "星图检索",
+        "en": "Star-Chart Reading"
+      }
+    },
+    {
+      "id": 7,
+      "key": "working",
+      "category": "work",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "working",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "专注执行",
+        "en": "Focused Working"
+      }
+    },
+    {
+      "id": 8,
+      "key": "dancing",
+      "category": "perform",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "dancing",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "星律轻舞",
+        "en": "Starlight Dance"
+      }
+    },
+    {
+      "id": 9,
+      "key": "fireworks",
+      "category": "perform",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "fireworks",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "盛夏烟花",
+        "en": "Summer Fireworks"
+      }
+    },
+    {
+      "id": 10,
+      "key": "hotpot",
+      "category": "daily",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "hotpot",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "沸腾火锅",
+        "en": "Bubbling Hotpot"
+      }
+    },
+    {
+      "id": 11,
+      "key": "violin",
+      "category": "perform",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "violin",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "星弦小提琴",
+        "en": "Star-String Violin"
+      }
+    },
+    {
+      "id": 12,
+      "key": "coffee",
+      "category": "daily",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "coffee",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "漂浮咖啡",
+        "en": "Antigravity Coffee"
+      }
+    },
+    {
+      "id": 13,
+      "key": "celebrate",
+      "category": "perform",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "celebrate",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "完工撒花",
+        "en": "Victory Confetti"
+      }
+    },
+    {
+      "id": 14,
+      "key": "oops",
+      "category": "work",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "oops",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "抓虫救急",
+        "en": "Bug Panic"
+      }
+    },
+    {
+      "id": 15,
+      "key": "sleepy",
+      "category": "daily",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "sleepy",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "微醺打盹",
+        "en": "Starry Doze"
+      }
+    },
+    {
+      "id": 16,
+      "key": "star_gaze",
+      "category": "daily",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "仰望星穹",
+        "en": "Stargazing"
+      }
+    },
+    {
+      "id": 17,
+      "key": "pat_happy",
+      "category": "daily",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "pat_happy",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "摸头开心",
+        "en": "Happy Headpat"
+      }
+    },
+    {
+      "id": 18,
+      "key": "wink_heart",
+      "category": "perform",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "wink_heart",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "异瞳放电",
+        "en": "Heterochromia Wink"
+      }
+    },
+    {
+      "id": 19,
+      "key": "crystal_cast",
+      "category": "perform",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "碎镜咏唱",
+        "en": "Prism Spellcast"
+      }
+    },
+    {
+      "id": 20,
+      "key": "music_hum",
+      "category": "perform",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "music_hum",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "轻哼小曲",
+        "en": "Gentle Humming"
+      }
+    },
+    {
+      "id": 21,
+      "key": "stretch",
+      "category": "daily",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "stretch",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "猫咪伸懒腰",
+        "en": "Cat Stretch"
+      }
+    },
+    {
+      "id": 22,
+      "key": "debug_hunt",
+      "category": "work",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "coding",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "激光抓虫",
+        "en": "Laser Bug Hunt"
+      }
+    },
+    {
+      "id": 23,
+      "key": "tea_break",
+      "category": "daily",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "coffee",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "下午茶歇",
+        "en": "Afternoon Tea"
+      }
+    },
+    {
+      "id": 24,
+      "key": "night_watch",
+      "category": "work",
+      "mode": "procedural",
+      "builtinActive": true,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "深夜陪写",
+        "en": "Late-Night Companion"
+      }
+    },
+    {
+      "id": 25,
+      "key": "git_commit",
+      "category": "work",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "celebrate",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "提交封印",
+        "en": "Git Commit Seal"
+      }
+    },
+    {
+      "id": 26,
+      "key": "code_review",
+      "category": "work",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "reading",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "代码审阅",
+        "en": "Code Review"
+      }
+    },
+    {
+      "id": 27,
+      "key": "refactor_spin",
+      "category": "work",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "thinking",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "重构旋风",
+        "en": "Refactor Spin"
+      }
+    },
+    {
+      "id": 28,
+      "key": "unit_pass",
+      "category": "work",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "celebrate",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "绿灯全过",
+        "en": "All Tests Green"
+      }
+    },
+    {
+      "id": 29,
+      "key": "build_wait",
+      "category": "work",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coffee",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "等待编译",
+        "en": "Waiting on Build"
+      }
+    },
+    {
+      "id": 30,
+      "key": "doc_write",
+      "category": "work",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coding",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "撰写文档",
+        "en": "Writing Docs"
+      }
+    },
+    {
+      "id": 31,
+      "key": "api_ping",
+      "category": "work",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "terminal",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "接口探针",
+        "en": "API Probe"
+      }
+    },
+    {
+      "id": 32,
+      "key": "context_compact",
+      "category": "work",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "记忆压缩",
+        "en": "Memory Compact"
+      }
+    },
+    {
+      "id": 33,
+      "key": "brainstorm_spark",
+      "category": "work",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "thinking",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "灵感迸发",
+        "en": "Brainstorm Spark"
+      }
+    },
+    {
+      "id": 34,
+      "key": "deploy_launch",
+      "category": "work",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "fireworks",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "点火发布",
+        "en": "Deploy Launch"
+      }
+    },
+    {
+      "id": 35,
+      "key": "piano_solo",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "music_hum",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "月光钢琴",
+        "en": "Moonlight Piano"
+      }
+    },
+    {
+      "id": 36,
+      "key": "idol_pose",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "wink_heart",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "偶像定格",
+        "en": "Idol Pose"
+      }
+    },
+    {
+      "id": 37,
+      "key": "magic_wand",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "星杖挥舞",
+        "en": "Star Wand Wave"
+      }
+    },
+    {
+      "id": 38,
+      "key": "ribbon_twirl",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "dancing",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "彩带回旋",
+        "en": "Ribbon Twirl"
+      }
+    },
+    {
+      "id": 39,
+      "key": "drum_beat",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "dancing",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "节拍鼓点",
+        "en": "Rhythm Drum"
+      }
+    },
+    {
+      "id": 40,
+      "key": "snow_globe",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "落雪水晶",
+        "en": "Snow Crystal"
+      }
+    },
+    {
+      "id": 41,
+      "key": "aurora_wave",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "极光漫舞",
+        "en": "Aurora Wave"
+      }
+    },
+    {
+      "id": 42,
+      "key": "meteor_wish",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "流星许愿",
+        "en": "Meteor Wish"
+      }
+    },
+    {
+      "id": 43,
+      "key": "bubble_blow",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "music_hum",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "幻彩吹泡",
+        "en": "Prism Bubbles"
+      }
+    },
+    {
+      "id": 44,
+      "key": "prism_shatter",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "fireworks",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "碎镜绽放",
+        "en": "Shattered Bloom"
+      }
+    },
+    {
+      "id": 45,
+      "key": "boba_sip",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coffee",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "珍珠奶茶",
+        "en": "Boba Milk Tea"
+      }
+    },
+    {
+      "id": 46,
+      "key": "ramen_slurp",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "hotpot",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "深夜拉面",
+        "en": "Midnight Ramen"
+      }
+    },
+    {
+      "id": 47,
+      "key": "cat_yarn",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "pat_happy",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "扑毛线球",
+        "en": "Chasing Yarn"
+      }
+    },
+    {
+      "id": 48,
+      "key": "umbrella_rain",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "听雨撑伞",
+        "en": "Rainy Umbrella"
+      }
+    },
+    {
+      "id": 49,
+      "key": "book_flip",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "reading",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "枕边夜读",
+        "en": "Bedside Book"
+      }
+    },
+    {
+      "id": 50,
+      "key": "cookie_munch",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "pat_happy",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "偷吃曲奇",
+        "en": "Cookie Munch"
+      }
+    },
+    {
+      "id": 51,
+      "key": "tail_groom",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "stretch",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "顺毛理尾",
+        "en": "Tail Grooming"
+      }
+    },
+    {
+      "id": 52,
+      "key": "ear_twitch",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "idle",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "猫耳轻颤",
+        "en": "Ear Twitch"
+      }
+    },
+    {
+      "id": 53,
+      "key": "paper_plane",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "greet",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "折纸飞机",
+        "en": "Paper Airplane"
+      }
+    },
+    {
+      "id": 54,
+      "key": "lantern_glow",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "hotpot",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "花灯祈福",
+        "en": "Lantern Blessing"
+      }
+    },
+    {
+      "id": 55,
+      "key": "spring_firecracker",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "fireworks",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "新春迎福",
+        "en": "Lunar New Year"
+      }
+    },
+    {
+      "id": 56,
+      "key": "sakura_breeze",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "dancing",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "樱吹雪舞",
+        "en": "Sakura Breeze"
+      }
+    },
+    {
+      "id": 57,
+      "key": "mid_autumn_moon",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "中秋赏月",
+        "en": "Moon Festival"
+      }
+    },
+    {
+      "id": 58,
+      "key": "halloween_candy",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "wink_heart",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "万圣糖果",
+        "en": "Spooky Candy"
+      }
+    },
+    {
+      "id": 59,
+      "key": "winter_scarf",
+      "category": "daily",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coffee",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "冬日围巾",
+        "en": "Winter Scarf"
+      }
+    },
+    {
+      "id": 60,
+      "key": "birthday_cake",
+      "category": "perform",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "celebrate",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "生日烛光",
+        "en": "Birthday Wishes"
+      }
+    },
+    {
+      "id": 61,
+      "key": "custom_slot_61",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #01",
+        "en": "Original Custom Slot #01"
+      }
+    },
+    {
+      "id": 62,
+      "key": "custom_slot_62",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "wink_heart",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #02",
+        "en": "Original Custom Slot #02"
+      }
+    },
+    {
+      "id": 63,
+      "key": "custom_slot_63",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #03",
+        "en": "Original Custom Slot #03"
+      }
+    },
+    {
+      "id": 64,
+      "key": "custom_slot_64",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coding",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #04",
+        "en": "Original Custom Slot #04"
+      }
+    },
+    {
+      "id": 65,
+      "key": "custom_slot_65",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "music_hum",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #05",
+        "en": "Original Custom Slot #05"
+      }
+    },
+    {
+      "id": 66,
+      "key": "custom_slot_66",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "dancing",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #06",
+        "en": "Original Custom Slot #06"
+      }
+    },
+    {
+      "id": 67,
+      "key": "custom_slot_67",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #07",
+        "en": "Original Custom Slot #07"
+      }
+    },
+    {
+      "id": 68,
+      "key": "custom_slot_68",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "wink_heart",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #08",
+        "en": "Original Custom Slot #08"
+      }
+    },
+    {
+      "id": 69,
+      "key": "custom_slot_69",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #09",
+        "en": "Original Custom Slot #09"
+      }
+    },
+    {
+      "id": 70,
+      "key": "custom_slot_70",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coding",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #10",
+        "en": "Original Custom Slot #10"
+      }
+    },
+    {
+      "id": 71,
+      "key": "custom_slot_71",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "music_hum",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #11",
+        "en": "Original Custom Slot #11"
+      }
+    },
+    {
+      "id": 72,
+      "key": "custom_slot_72",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "dancing",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #12",
+        "en": "Original Custom Slot #12"
+      }
+    },
+    {
+      "id": 73,
+      "key": "custom_slot_73",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #13",
+        "en": "Original Custom Slot #13"
+      }
+    },
+    {
+      "id": 74,
+      "key": "custom_slot_74",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "wink_heart",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #14",
+        "en": "Original Custom Slot #14"
+      }
+    },
+    {
+      "id": 75,
+      "key": "custom_slot_75",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #15",
+        "en": "Original Custom Slot #15"
+      }
+    },
+    {
+      "id": 76,
+      "key": "custom_slot_76",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coding",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #16",
+        "en": "Original Custom Slot #16"
+      }
+    },
+    {
+      "id": 77,
+      "key": "custom_slot_77",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "music_hum",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #17",
+        "en": "Original Custom Slot #17"
+      }
+    },
+    {
+      "id": 78,
+      "key": "custom_slot_78",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "dancing",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #18",
+        "en": "Original Custom Slot #18"
+      }
+    },
+    {
+      "id": 79,
+      "key": "custom_slot_79",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #19",
+        "en": "Original Custom Slot #19"
+      }
+    },
+    {
+      "id": 80,
+      "key": "custom_slot_80",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "wink_heart",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #20",
+        "en": "Original Custom Slot #20"
+      }
+    },
+    {
+      "id": 81,
+      "key": "custom_slot_81",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #21",
+        "en": "Original Custom Slot #21"
+      }
+    },
+    {
+      "id": 82,
+      "key": "custom_slot_82",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coding",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #22",
+        "en": "Original Custom Slot #22"
+      }
+    },
+    {
+      "id": 83,
+      "key": "custom_slot_83",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "music_hum",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #23",
+        "en": "Original Custom Slot #23"
+      }
+    },
+    {
+      "id": 84,
+      "key": "custom_slot_84",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "dancing",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #24",
+        "en": "Original Custom Slot #24"
+      }
+    },
+    {
+      "id": 85,
+      "key": "custom_slot_85",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #25",
+        "en": "Original Custom Slot #25"
+      }
+    },
+    {
+      "id": 86,
+      "key": "custom_slot_86",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "wink_heart",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #26",
+        "en": "Original Custom Slot #26"
+      }
+    },
+    {
+      "id": 87,
+      "key": "custom_slot_87",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #27",
+        "en": "Original Custom Slot #27"
+      }
+    },
+    {
+      "id": 88,
+      "key": "custom_slot_88",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coding",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #28",
+        "en": "Original Custom Slot #28"
+      }
+    },
+    {
+      "id": 89,
+      "key": "custom_slot_89",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "music_hum",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #29",
+        "en": "Original Custom Slot #29"
+      }
+    },
+    {
+      "id": 90,
+      "key": "custom_slot_90",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "dancing",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #30",
+        "en": "Original Custom Slot #30"
+      }
+    },
+    {
+      "id": 91,
+      "key": "custom_slot_91",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #31",
+        "en": "Original Custom Slot #31"
+      }
+    },
+    {
+      "id": 92,
+      "key": "custom_slot_92",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "wink_heart",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #32",
+        "en": "Original Custom Slot #32"
+      }
+    },
+    {
+      "id": 93,
+      "key": "custom_slot_93",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #33",
+        "en": "Original Custom Slot #33"
+      }
+    },
+    {
+      "id": 94,
+      "key": "custom_slot_94",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coding",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #34",
+        "en": "Original Custom Slot #34"
+      }
+    },
+    {
+      "id": 95,
+      "key": "custom_slot_95",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "music_hum",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #35",
+        "en": "Original Custom Slot #35"
+      }
+    },
+    {
+      "id": 96,
+      "key": "custom_slot_96",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "dancing",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #36",
+        "en": "Original Custom Slot #36"
+      }
+    },
+    {
+      "id": 97,
+      "key": "custom_slot_97",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #37",
+        "en": "Original Custom Slot #37"
+      }
+    },
+    {
+      "id": 98,
+      "key": "custom_slot_98",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "wink_heart",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #38",
+        "en": "Original Custom Slot #38"
+      }
+    },
+    {
+      "id": 99,
+      "key": "custom_slot_99",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #39",
+        "en": "Original Custom Slot #39"
+      }
+    },
+    {
+      "id": 100,
+      "key": "custom_slot_100",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coding",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #40",
+        "en": "Original Custom Slot #40"
+      }
+    },
+    {
+      "id": 101,
+      "key": "custom_slot_101",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "music_hum",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #41",
+        "en": "Original Custom Slot #41"
+      }
+    },
+    {
+      "id": 102,
+      "key": "custom_slot_102",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "dancing",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #42",
+        "en": "Original Custom Slot #42"
+      }
+    },
+    {
+      "id": 103,
+      "key": "custom_slot_103",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "crystal_cast",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #43",
+        "en": "Original Custom Slot #43"
+      }
+    },
+    {
+      "id": 104,
+      "key": "custom_slot_104",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "wink_heart",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #44",
+        "en": "Original Custom Slot #44"
+      }
+    },
+    {
+      "id": 105,
+      "key": "custom_slot_105",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "star_gaze",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #45",
+        "en": "Original Custom Slot #45"
+      }
+    },
+    {
+      "id": 106,
+      "key": "custom_slot_106",
+      "category": "custom",
+      "mode": "slot",
+      "builtinActive": false,
+      "proceduralPreset": "coding",
+      "spriteSheet": "",
+      "cols": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "fps": 24,
+      "loop": true,
+      "names": {
+        "zh-CN": "原创扩展槽 #46",
+        "en": "Original Custom Slot #46"
+      }
+    }
+  ]
+}

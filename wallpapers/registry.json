@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "series": [
+    {
+      "id": "star-prism",
+      "names": {
+        "zh-CN": "碎镜星穹 · 默认典藏",
+        "zh-TW": "碎鏡星穹 · 預設典藏",
+        "en": "Shattered Star Prism",
+        "ja": "砕鏡星穹 · デフォルト",
+        "ko": "쇄경성궁 · 기본 컬렉션"
+      },
+      "preview": "wallpapers/star-prism/preview.png",
+      "dynamic": "wallpapers/star-prism/dynamic.webp",
+      "static": "wallpapers/star-prism/static.webp",
+      "fallbackHomeSvg": "plugin-template/assets/home-star-prism.svg",
+      "fallbackChatSvg": "plugin-template/assets/chat-star-prism.svg"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+bin/
+obj/
+.superpowers/
+config.json
+*.tmp
+*.user

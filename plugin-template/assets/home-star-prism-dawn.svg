@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      @keyframes floatDawn {
+        0%, 100% { transform: translateY(0px); opacity: 0.75; }
+        50% { transform: translateY(-12px); opacity: 0.96; }
+      }
+      .dawn-float { animation: floatDawn 10s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .dawn-float { animation: none !important; }
+      }
+    </style>
+    <linearGradient id="dawnSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdfbff"/>
+      <stop offset="50%" stop-color="#f5effc"/>
+      <stop offset="100%" stop-color="#eef6ff"/>
+    </linearGradient>
+    <radialGradient id="dawnRose" cx="28%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#f48fb1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f48fb1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dawnGold" cx="72%" cy="26%" r="40%">
+      <stop offset="0%" stop-color="#ffd580" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#ffd580" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#dawnSky)"/>
+  <ellipse cx="540" cy="300" rx="560" ry="340" fill="url(#dawnRose)"/>
+  <ellipse cx="1380" cy="280" rx="540" ry="320" fill="url(#dawnGold)"/>
+  <g class="dawn-float" stroke="#b83b72" stroke-opacity="0.16" fill="#ffffff" fill-opacity="0.36">
+    <polygon points="240,190 390,115 345,305"/>
+    <polygon points="1520,175 1690,115 1620,315"/>
+    <polygon points="880,105 960,55 1040,105 960,175"/>
+  </g>
+</svg>

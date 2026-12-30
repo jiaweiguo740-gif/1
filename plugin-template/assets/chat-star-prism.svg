@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.22; }
+        50% { opacity: 0.65; }
+      }
+      .tw-a { animation: twinkle 6s ease-in-out infinite; }
+      .tw-b { animation: twinkle 8s ease-in-out 2s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .tw-a, .tw-b { animation: none !important; }
+      }
+    </style>
+    <radialGradient id="chatGlowA" cx="15%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#f48fb1" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f48fb1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="chatGlowB" cx="86%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#7ce0ff" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#7ce0ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="#0d0f1f" fill-opacity="0.25"/>
+  <rect width="1920" height="1080" fill="url(#chatGlowA)"/>
+  <rect width="1920" height="1080" fill="url(#chatGlowB)"/>
+  <g stroke="#ffffff" stroke-opacity="0.06" fill="none">
+    <polygon points="110,120 240,70 205,220"/>
+    <polygon points="1790,160 1670,105 1715,255"/>
+    <polygon points="160,920 275,855 245,985"/>
+    <polygon points="1760,890 1640,835 1685,965"/>
+  </g>
+  <g class="tw-a" fill="#ffd580">
+    <circle cx="180" cy="280" r="2"/>
+    <circle cx="1720" cy="340" r="2.2"/>
+    <circle cx="260" cy="740" r="1.8"/>
+  </g>
+  <g class="tw-b" fill="#f48fb1">
+    <circle cx="1650" cy="680" r="2"/>
+    <circle cx="140" cy="540" r="1.8"/>
+    <circle cx="1810" cy="520" r="1.9" fill="#7ce0ff"/>
+  </g>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      @keyframes driftNebula {
+        0%, 100% { transform: translate3d(0px, 0px, 0) scale(1); opacity: 0.72; }
+        50% { transform: translate3d(28px, -18px, 0) scale(1.06); opacity: 0.94; }
+      }
+      @keyframes pulseStar {
+        0%, 100% { opacity: 0.35; transform: scale(0.88); }
+        50% { opacity: 1; transform: scale(1.16); }
+      }
+      @keyframes floatShard {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-16px) rotate(2.2deg); }
+      }
+      .nebula { animation: driftNebula 12.04s ease-in-out infinite; transform-origin: center; }
+      .shard-a { animation: floatShard 8.5s ease-in-out infinite; transform-origin: center; }
+      .shard-b { animation: floatShard 11.2s ease-in-out infinite reverse; transform-origin: center; }
+      .star-1 { animation: pulseStar 3.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .star-2 { animation: pulseStar 5.1s ease-in-out 1.4s infinite; transform-box: fill-box; transform-origin: center; }
+      @media (prefers-reduced-motion: reduce) {
+        .nebula, .shard-a, .shard-b, .star-1, .star-2 { animation: none !important; }
+      }
+    </style>
+    <radialGradient id="bgSky" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#1d2147"/>
+      <stop offset="52%" stop-color="#11142b"/>
+      <stop offset="100%" stop-color="#090b18"/>
+    </radialGradient>
+    <radialGradient id="pinkHalo" cx="30%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#f48fb1" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#f48fb1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldHalo" cx="72%" cy="28%" r="40%">
+      <stop offset="0%" stop-color="#ffd580" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffd580" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassShard1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7ce0ff" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#f48fb1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="glassShard2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd580" stop-opacity="0.26"/>
+      <stop offset="60%" stop-color="#b39ddb" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#7ce0ff" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bgSky)"/>
+  <g class="nebula">
+    <ellipse cx="560" cy="340" rx="620" ry="380" fill="url(#pinkHalo)"/>
+    <ellipse cx="1380" cy="310" rx="580" ry="360" fill="url(#goldHalo)"/>
+  </g>
+
+  <g stroke="#a9b8ff" stroke-opacity="0.16" stroke-width="1.2" fill="none">
+    <path d="M180,210 L420,140 L630,260 L480,410 Z"/>
+    <path d="M1320,150 L1580,110 L1730,290 L1460,370 Z"/>
+    <path d="M740,120 L960,70 L1180,165 L960,280 Z"/>
+    <circle cx="960" cy="340" r="290" stroke-dasharray="6 10"/>
+    <circle cx="960" cy="340" r="430" stroke-opacity="0.1"/>
+  </g>
+
+  <g class="shard-a">
+    <polygon points="220,180 390,95 340,310" fill="url(#glassShard1)" stroke="#ffffff" stroke-opacity="0.25"/>
+    <polygon points="1510,160 1710,110 1630,335" fill="url(#glassShard2)" stroke="#ffd580" stroke-opacity="0.28"/>
+    <polygon points="410,540 530,455 505,620" fill="url(#glassShard2)" stroke="#f48fb1" stroke-opacity="0.22"/>
+  </g>
+
+  <g class="shard-b">
+    <polygon points="1290,480 1445,410 1390,595" fill="url(#glassShard1)" stroke="#7ce0ff" stroke-opacity="0.26"/>
+    <polygon points="860,95 960,42 1055,112 960,185" fill="url(#glassShard1)" stroke="#ffffff" stroke-opacity="0.3"/>
+    <polygon points="145,465 265,395 235,545" fill="url(#glassShard1)" stroke="#7ce0ff" stroke-opacity="0.2"/>
+  </g>
+
+  <g class="star-1" fill="#ffffff">
+    <path d="M960 220 C965 256, 984 275, 1020 280 C984 285, 965 304, 960 340 C955 304, 936 285, 900 280 C936 275, 955 256, 960 220 Z" fill="#ffd580" opacity="0.88"/>
+    <circle cx="310" cy="240" r="3"/>
+    <circle cx="640" cy="180" r="2.5"/>
+    <circle cx="1240" cy="210" r="3"/>
+    <circle cx="1610" cy="250" r="2.6"/>
+  </g>
+  <g class="star-2" fill="#f48fb1">
+    <path d="M520 250 C523 270, 534 281, 554 284 C534 287, 523 298, 520 318 C517 298, 506 287, 486 284 C506 281, 517 270, 520 250 Z" opacity="0.82"/>
+    <path d="M1410 240 C1413 258, 1423 268, 1441 271 C1423 274, 1413 284, 1410 302 C1407 284, 1397 274, 1379 271 C1397 268, 1407 258, 1410 240 Z" fill="#7ce0ff" opacity="0.82"/>
+    <circle cx="780" cy="390" r="2.2" fill="#ffffff"/>
+    <circle cx="1150" cy="370" r="2.4" fill="#ffd580"/>
+  </g>
+</svg>

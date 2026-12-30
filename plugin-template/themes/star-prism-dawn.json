@@ -1,0 +1,57 @@
+{
+  "id": "star-prism-dawn",
+  "label": "碎镜星穹 · Star Prism",
+  "mode": "light",
+  "seeds": {
+    "background": "#f7f5fc",
+    "foreground": "#1d1a30",
+    "primary": "#b83b72",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#8a4b08",
+    "sidebar": "#efeaf8d8",
+    "card": "#ffffffcc",
+    "homeGlow": "#f48fb136",
+    "border": "#2a22481a",
+    "cardBorder": "#b83b7229",
+    "link": "#165ba8",
+    "success": "#1b7a46",
+    "warning": "#945800",
+    "error": "#c2274a",
+    "sidebarStrong": "#eae4f5",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#2a224836",
+    "cardBorderStrong": "#b83b724d"
+  },
+  "syntax": {
+    "comment": "#6c648b",
+    "punctuation": "#3c3556",
+    "property": "#8a4b08",
+    "deleted": "#c2274a",
+    "inserted": "#1b7a46",
+    "tag": "#b83b72",
+    "constant": "#8a4b08",
+    "number": "#9c4400",
+    "string": "#1b7a46",
+    "attrName": "#8a4b08",
+    "builtin": "#165ba8",
+    "operator": "#b83b72",
+    "variable": "#1d1a30",
+    "attrValue": "#1b7a46",
+    "keyword": "#6e32b5",
+    "function": "#165ba8",
+    "className": "#8a4b08",
+    "regex": "#b83b72"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-star-prism-dawn.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/home-star-prism-dawn.svg",
+      "rendering": "auto",
+      "opacity": 0.45
+    }
+  }
+}
